@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ananya Pal portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Ananya Pal, a computer science graduate. A dark, bold page with a 3D-style cartoon coder, a robot sidekick, stacking project cards, scroll animations, skills, research, education and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0d;--ink:#e9ebf2;--mute:#a7abba;--paper:#f4f5f8;--dark:#111218;--grad:linear-gradient(95deg,#3a1d9c,#b01eb8 45%,#f2468f 70%,#ff9a3d);color-scheme:dark}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.6 Kanit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:900;text-transform:uppercase;line-height:1.05}h3{font-weight:600}
+.big,h2{font-size:clamp(46px,11vw,130px);text-align:center;background:linear-gradient(#f4f6fb 20%,#737b8e);-webkit-background-clip:text;background-clip:text;color:transparent}
+section{padding:80px 20px;scroll-margin-top:10px}.w{max-width:960px;margin:auto}
+a{color:inherit}:focus-visible{outline:3px solid #ff9a3d;outline-offset:3px}
+.pill{display:inline-block;font:600 14px Kanit,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#fff;background:var(--grad);border:2px solid #fff;border-radius:99px;padding:12px 30px;cursor:pointer;transition:scale .2s}
+.pill:hover{scale:1.07}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}
+@keyframes rv{from{opacity:.15;translate:0 50px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-20%;z-index:-1;background:radial-gradient(circle at 25% 35%,#3a1d9c99,transparent 35%),radial-gradient(circle at 75% 55%,#b01eb866,transparent 35%),radial-gradient(circle at 50% 90%,#ff9a3d44,transparent 30%);animation:drift 12s ease-in-out infinite alternate}
+.stage{position:relative;width:min(400px,80vw);margin:-4.5vw auto -20px}.stage .face{width:100%;margin:0}
+.orbit{position:absolute;left:50%;top:52%;width:0;height:0;animation:spin 16s linear infinite}
+.orbit i{position:absolute;font:600 18px/1 Kanit,system-ui,sans-serif;font-style:normal;transform:translate(-50%,-50%) rotate(var(--r)) translateY(calc(-1 * min(205px,40vw))) rotate(calc(-1 * var(--r)))}
+.orbit i b{display:block;background:#fff;color:#111218;border-radius:99px;padding:8px 13px;white-space:nowrap;animation:spin 16s linear infinite reverse}
+.hand{position:absolute;right:-2%;bottom:14%;font-size:clamp(44px,8vw,76px);transform-origin:70% 90%;animation:hi 1.6s ease-in-out infinite;pointer-events:none}
+.talk{position:absolute;left:-4%;top:12%;background:#fff;color:#111218;font-weight:600;font-size:15px;border-radius:18px 18px 2px 18px;padding:8px 14px;max-width:170px;line-height:1.3;pointer-events:none;animation:pop .5s}
+.hero h1 span{display:inline-block;background:inherit;-webkit-background-clip:text;background-clip:text;animation:hop 3s ease-in-out infinite;animation-delay:calc(var(--i) * .1s)}
+.hero h1{background:none;color:#fff}.hero h1 span{color:#e9ebf2}.hero h1 span:nth-child(n+7){color:#ff7ab6}
+#party{position:fixed;left:10px;bottom:10px;z-index:10}
+.bit{position:fixed;z-index:20;pointer-events:none;font-size:20px;line-height:1}
+body.party{animation:hue 8s linear infinite}
+body.party .face .bob{animation:dance .9s ease-in-out infinite}
+.proj,.box{transform-style:preserve-3d;transition:transform .15s,border-color .2s}
+@keyframes drift{to{transform:translate(6%,-5%) rotate(8deg)}}
+@keyframes hi{0%,100%{rotate:-12deg}50%{rotate:28deg}}
+@keyframes pop{from{scale:0}}
+@keyframes hop{0%,70%,100%{translate:0 0}80%{translate:0 -18px}}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+@keyframes dance{25%{translate:-22px -16px;rotate:-9deg}75%{translate:22px -16px;rotate:9deg}}
+</style>
+</head>
+<body>
+<style>
+.hero{min-height:620px;padding:18px 20px 30px;display:flex;flex-direction:column;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;text-transform:uppercase;letter-spacing:.1em;font-size:14px;font-weight:400}
+nav a{text-decoration:none}nav a:hover{color:#f2468f}
+.hero h1{font-size:clamp(40px,11.2vw,150px);white-space:nowrap;margin-top:22px;animation:drop .9s both}
+.face{display:block;width:min(400px,80vw);margin:-4.5vw auto -20px;position:relative;cursor:pointer;background:none;border:0;padding:0;animation:drop 1s .15s both}
+.face svg{display:block;width:100%;overflow:visible;transition:transform .15s ease-out;filter:drop-shadow(0 30px 30px #000)}
+.bob{animation:bob 4s ease-in-out infinite}.lid{animation:blink 4.5s infinite;transform-box:fill-box;transform-origin:center}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-top:auto;position:relative}
+.foot p{max-width:270px;text-transform:uppercase;font-size:14px;letter-spacing:.04em;line-height:1.5}
+@keyframes drop{from{opacity:0;translate:0 50px}}@keyframes bob{50%{translate:0 -12px}}
+@keyframes blink{0%,93%,100%{scale:1 1}96%{scale:1 .08}}
+</style>
+<header class="hero">
+<nav aria-label="Sections"><a href="#about">About</a><a href="#do">What I do</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<h1 class="big">Hi, I’m Ananya</h1>
+<div class="stage"><div class="orbit" aria-hidden="true"><i style="--r:0deg"><b>React</b></i><i style="--r:60deg"><b>Python</b></i><i style="--r:120deg"><b>Java</b></i><i style="--r:180deg"><b>AI</b></i><i style="--r:240deg"><b>Next.js</b></i><i style="--r:300deg"><b>SQL</b></i></div><button class="face" id="face" type="button" aria-label="Cartoon coder. Tap to make her wink.">
+<div class="bob"><svg id="head" viewBox="0 0 400 420" aria-hidden="true">
+<defs>
+<radialGradient id="skin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#ffd9bd"/><stop offset=".65" stop-color="#e8a57c"/><stop offset="1" stop-color="#b56e50"/></radialGradient>
+<radialGradient id="hair" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#6a4257"/><stop offset=".5" stop-color="#2c1a2a"/><stop offset="1" stop-color="#120a13"/></radialGradient>
+<linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3a1d9c"/></linearGradient>
+</defs>
+<circle cx="292" cy="72" r="58" fill="url(#hair)"/>
+<path d="M70 200C50 90 120 40 205 42s150 55 130 165c-8 60 20 105-8 140H80c-30-40-2-85-10-147Z" fill="url(#hair)"/>
+<path d="M75 420c5-60 55-80 125-80s122 20 128 80Z" fill="url(#hood)"/>
+<rect x="170" y="290" width="62" height="70" rx="28" fill="#c9835f"/>
+<circle cx="90" cy="220" r="24" fill="url(#skin)"/><circle cx="312" cy="220" r="24" fill="url(#skin)"/>
+<circle cx="86" cy="252" r="11" fill="none" stroke="#ffc94d" stroke-width="5"/><circle cx="316" cy="252" r="11" fill="none" stroke="#ffc94d" stroke-width="5"/>
+<path d="M93 180C93 100 140 85 201 85s108 20 108 95c0 100-55 155-108 155S93 280 93 180Z" fill="url(#skin)"/>
+<path d="M86 195C80 95 140 62 215 68c70 6 112 55 101 135-18-38-30-66-42-84-30 38-105 62-160 54-14 5-22 12-28 22Z" fill="url(#hair)"/>
+<g fill="#fff"><g class="lid" id="le"><ellipse cx="150" cy="210" rx="28" ry="30"/><g class="iris"><circle cx="152" cy="213" r="17" fill="#5a3020"/><circle cx="152" cy="213" r="9" fill="#140a08"/><circle cx="158" cy="206" r="5"/></g></g>
+<g class="lid" id="re"><ellipse cx="252" cy="210" rx="28" ry="30"/><g class="iris"><circle cx="250" cy="213" r="17" fill="#5a3020"/><circle cx="250" cy="213" r="9" fill="#140a08"/><circle cx="256" cy="206" r="5"/></g></g></g>
+<g fill="none" stroke="#24121c" stroke-linecap="round"><path stroke-width="9" d="M122 168q26-16 54-3M226 165q28-13 54 3"/><path stroke="#f2468f" stroke-width="6" d="M108 210a42 40 0 1 0 84 0a42 40 0 1 0-84 0M210 210a42 40 0 1 0 84 0a42 40 0 1 0-84 0M192 205q9-8 18 0M108 205l-18-4M294 205l18-4"/><path stroke="#b56e50" stroke-width="6" d="M196 245q6 10 14 1"/></g>
+<path d="M165 278q36 12 72 0q-10 34-36 34t-36-34Z" fill="#8c2942"/><path d="M172 281q29 8 58 0l-4 9q-25 7-50 0Z" fill="#fff"/>
+<g fill="#f2468f" opacity=".28"><ellipse cx="122" cy="262" rx="20" ry="12"/><ellipse cx="282" cy="262" rx="20" ry="12"/></g>
+</svg></div></button><span class="hand" aria-hidden="true">👋</span><span class="talk" id="talk">Hey! Tap me!</span></div>
+<div class="foot"><p>A computer science engineer passionate about full-stack apps, AI tools and data</p><a class="pill" href="#contact">Contact me</a></div>
+</header>
+
+<style>
+.rows{padding:30px 0;overflow:hidden}
+.row{display:flex;gap:14px;width:max-content;margin-bottom:14px}
+.row span{display:grid;place-items:center;width:240px;height:130px;border-radius:20px;font:900 24px Kanit,system-ui,sans-serif;text-transform:uppercase;color:#fff;text-shadow:0 2px 10px #0009;background:radial-gradient(circle at 25% 30%,var(--c),transparent 60%),radial-gradient(circle at 80% 75%,var(--d),transparent 55%),#1c1b2b}
+</style>
+<div class="rows" aria-hidden="true"><div class="row" id="r1"></div><div class="row" id="r2"></div></div>
+
+<style>
+#about{position:relative;text-align:center;padding-block:120px}
+#about p{max-width:640px;margin:26px auto 34px;font-size:clamp(18px,2.4vw,23px);font-weight:400}
+#about p span{color:var(--ink)}
+@supports (animation-timeline:view()){#about p span{animation:lit linear both;animation-timeline:view();animation-range:entry 40% cover 45%}}
+@keyframes lit{from{opacity:.18}}
+.toy{position:absolute;font-size:clamp(46px,9vw,110px);line-height:1;animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 14px 14px #0008)}
+</style>
+<section id="about">
+<span class="toy" style="left:5%;top:40px" aria-hidden="true">💜</span><span class="toy" style="right:6%;top:60px;animation-delay:-1s" aria-hidden="true">🤖</span><span class="toy" style="left:8%;bottom:20px;animation-delay:-2s" aria-hidden="true">💻</span><span class="toy" style="right:8%;bottom:30px;animation-delay:-3s" aria-hidden="true">✨</span>
+<h2>About me</h2>
+<p id="bio">I am a Computer Science Engineering graduate from Chandigarh University, based in Kanpur. I build full-stack web apps and AI-powered tools, and I enjoy turning messy data into clear dashboards.</p>
+<a class="pill" href="#contact">Contact me</a>
+</section>
+
+<style>
+.light{background:var(--paper);color:var(--dark);border-radius:44px 44px 0 0}
+.light h2{background:linear-gradient(#111218,#4a4f60);-webkit-background-clip:text;background-clip:text;margin-bottom:40px}
+.item{display:flex;gap:clamp(16px,5vw,50px);align-items:center;padding:26px 0;border-bottom:1px solid #11121830}
+.item b{font-weight:900;font-size:clamp(40px,8vw,96px);line-height:1;min-width:1.3em}
+.item h3{font-size:clamp(18px,2.6vw,26px)}.item p{color:#4a4f60}
+</style>
+<section class="light" id="do"><div class="w"><h2>What I do</h2>
+<div class="item rv"><b>01</b><div><h3>Full-stack development</h3><p>React, Next.js, Node.js and Express apps with REST APIs, authentication and databases.</p></div></div>
+<div class="item rv"><b>02</b><div><h3>AI applications</h3><p>LLM-powered agents and assistants built with the OpenAI API.</p></div></div>
+<div class="item rv"><b>03</b><div><h3>Data engineering</h3><p>Data pipelines and automated ETL workflows for cloud-based solutions.</p></div></div>
+<div class="item rv"><b>04</b><div><h3>Analytics and dashboards</h3><p>Interactive Power BI reports that make performance metrics easy to read.</p></div></div>
+<div class="item rv"><b>05</b><div><h3>Internship: Celebal Technologies</h3><p>Data Engineering &amp; Analytics Intern. Built pipelines and dashboards, and supported real-time analytics that improved query efficiency and data access.</p></div></div>
+</div></section>
+
+<style>
+.stack{display:grid;gap:30px}
+.proj{background:var(--bg);border:2px solid #d9dce8;border-radius:34px;padding:24px}
+@media (min-width:700px) and (min-height:720px){.proj{position:sticky}.proj:nth-child(1){top:20px}.proj:nth-child(2){top:48px}.proj:nth-child(3){top:76px}}
+.head{display:flex;flex-wrap:wrap;gap:18px;align-items:center}.head b{font-weight:900;font-size:clamp(40px,7vw,80px);line-height:1}
+.head h3{font-size:clamp(22px,3.5vw,32px)}.head small{display:block;color:var(--mute);text-transform:uppercase;letter-spacing:.08em}
+.proj ul{padding-left:20px;margin:14px 0;color:var(--mute)}
+.art{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.art div{border-radius:22px;min-height:120px;display:grid;place-items:center;font-size:56px;background:radial-gradient(circle at 20% 25%,var(--c),transparent 60%),radial-gradient(circle at 85% 80%,var(--d),transparent 60%),#1c1b2b}
+.art div:last-child{font:600 15px/1.8 Kanit,system-ui,sans-serif;text-align:center;padding:10px;text-shadow:0 1px 8px #000}
+</style>
+<section id="projects"><div class="w"><h2 style="margin-bottom:40px">Projects</h2><div class="stack">
+<article class="proj" style="--c:#8b5cf6;--d:#f2468f"><div class="head"><b>01</b><div><small>AI desktop companion</small><h3>My AI Friend</h3></div></div>
+<ul><li>Real-time screen context help, voice interaction and coding support.</li><li>Chat, memory, focus mode and customizable AI personalities.</li><li>Privacy controls, API-key security, cooldown triggers and an API-free Demo Mode.</li></ul>
+<div class="art"><div aria-hidden="true">🤖💬</div><div>React<br>Electron<br>TypeScript<br>Node.js<br>OpenAI API</div></div></article>
+<article class="proj" style="--c:#06b6d4;--d:#3b3fd8"><div class="head"><b>02</b><div><small>LLM research agent</small><h3>ResearchPilot</h3></div></div>
+<ul><li>Splits complex queries into sub-tasks and writes structured research reports.</li><li>Multi-stage pipeline for planning, analysis, synthesis and report compilation.</li><li>Express REST APIs with MongoDB storage for queries and reports.</li></ul>
+<div class="art"><div aria-hidden="true">🔎📑</div><div>React<br>Node.js<br>Express<br>MongoDB<br>OpenAI API</div></div></article>
+<article class="proj" style="--c:#ff9a3d;--d:#b01eb8"><div class="head"><b>03</b><div><small>Full-stack social media app</small><h3>ReelsPro</h3></div></div>
+<ul><li>User authentication, session management and video reel uploads.</li><li>NextAuth with JWT sessions, plus ImageKit for fast video streaming.</li><li>Responsive DaisyUI and Tailwind interface with Next.js API routes.</li></ul>
+<div class="art"><div aria-hidden="true">🎬❤️</div><div>Next.js<br>React<br>MongoDB<br>Mongoose<br>JWT</div></div></article>
+</div></div></section>
+
+<style>
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px;margin-top:40px}
+.box{border:1px solid #ffffff38;border-radius:24px;padding:22px;transition:border-color .2s,translate .2s}.box:hover{border-color:#f2468f;translate:0 -6px}
+.box h3{font-size:19px;margin-bottom:8px}.box p{color:var(--mute)}
+</style>
+<section><div class="w"><h2>Toolbox</h2><div class="boxes">
+<div class="box rv"><h3>Languages</h3><p>Java, C++, Python, JavaScript, SQL</p></div>
+<div class="box rv"><h3>Core CS</h3><p>OOP, Data Structures &amp; Algorithms, Collections, DBMS, Operating Systems</p></div>
+<div class="box rv"><h3>Web</h3><p>HTML, CSS, React.js, Next.js, Node.js, Express.js, REST APIs</p></div>
+<div class="box rv"><h3>Databases</h3><p>MySQL, MongoDB, PostgreSQL, NoSQL</p></div>
+<div class="box rv"><h3>Tools</h3><p>Git, GitHub, Postman, Microsoft Excel, Power BI</p></div>
+<div class="box rv"><h3>Certifications</h3><p>Microsoft Power BI Data Analyst<br>Python for Everybody<br>AWS S3 Basics<br>Introduction to NoSQL &amp; Relational Databases</p></div>
+</div></div></section>
+
+<section><div class="w"><h2>Milestones</h2><div class="boxes">
+<div class="box rv"><h3>Published research</h3><p>Network-Aware Customer Churn Prediction in Banking Using Graph Machine Learning Techniques. ICSCPS 2026, Springer Nature SIST Vol. 505, pp. 238–249.<br><a href="https://doi.org/10.1007/978-3-032-29237-7_21" target="_blank" rel="noopener">Read via DOI</a></p></div>
+<div class="box rv"><h3>Education</h3><p><b>2022–2026</b> B.E. CSE, Chandigarh University, CGPA 8.54/10<br><b>2019–2021</b> Class XII Science, KVS IIT Kanpur, 92.2%<br><b>2017–2019</b> Class X, KVS Kanpur, 91.6%</p></div>
+<div class="box rv"><h3>Achievements</h3><p>Selected for WeForShe Myntra HackerRamp<br>Class Representative, Chandigarh University<br>Participated in Electrothon Hackathon, NIT Hamirpur</p></div>
+</div></div></section>
+
+<style>
+#contact h2{text-align:left;font-size:clamp(46px,9vw,100px);margin-bottom:24px}
+#contact a{font-weight:400;font-size:clamp(18px,3vw,26px);overflow-wrap:anywhere}
+.shapes{display:flex;justify-content:space-between;margin-top:50px}
+.shapes i{width:11%;aspect-ratio:1;background:var(--c);animation:spin 8s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+footer{padding:40px 20px 110px}
+</style>
+<section class="light" id="contact"><div class="w"><h2>Let’s get<br>in touch</h2>
+<p><a href="mailto:techananya123@gmail.com">techananya123@gmail.com</a><br><a href="tel:+916393009585">+91 63930 09585</a><br>Kanpur, India</p>
+<p style="margin-top:22px"><button class="pill" id="copy" type="button" style="border-color:#111218">Copy email</button></p></div></section>
+<footer><div class="w"><h3 style="font-size:40px">Ananya Pal</h3><p>© 2026</p>
+<div class="shapes" aria-hidden="true"><i style="--c:#7c4dff;border-radius:50%"></i><i style="--c:#a4e84b;border-radius:50% 0"></i><i style="--c:#cfe6ff;clip-path:polygon(50% 0,100% 100%,0 100%)"></i><i style="--c:#ff9a3d;border-radius:50% 50% 0 0"></i><i style="--c:#f2468f;clip-path:polygon(50% 0,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0 50%,37% 37%)"></i><i style="--c:#35d6c8;border-radius:30%"></i></div></div></footer>
+
+<style>
+#buddy{position:fixed;right:10px;bottom:10px;z-index:9;display:flex;align-items:flex-end;gap:6px;pointer-events:none;transition:translate .4s,opacity .4s,visibility .4s}
+#buddy.off{translate:0 140%;opacity:0;visibility:hidden}
+#buddy svg{width:70px;flex:none;animation:bob 3s ease-in-out infinite}
+.say{background:#fff;color:#111218;border-radius:16px;padding:7px 12px;font-size:13px;max-width:190px;margin-bottom:34px;font-weight:400}
+.say button{pointer-events:auto;background:none;border:0;cursor:pointer;font-size:17px;margin-left:6px;color:#4a4f60}
+</style>
+<button class="pill" id="party" type="button" aria-pressed="false">Party mode</button>
+<div id="buddy" class="off"><div class="say"><span id="tip"></span><button id="bye" type="button" aria-label="Hide robot">×</button></div>
+<svg viewBox="0 0 100 110" aria-hidden="true"><path d="M50 20V8" stroke="#8b5cf6" stroke-width="4"/><circle cx="50" cy="8" r="6" fill="#f2468f"/><rect x="8" y="20" width="84" height="58" rx="24" fill="#8b5cf6"/><rect x="18" y="30" width="64" height="38" rx="16" fill="#111218"/><circle cx="36" cy="46" r="6" fill="#7ff5e1"/><circle cx="64" cy="46" r="6" fill="#7ff5e1"/><path d="M41 57q9 7 18 0" fill="none" stroke="#7ff5e1" stroke-width="3" stroke-linecap="round"/><rect x="28" y="80" width="44" height="28" rx="12" fill="#8b5cf6"/></svg></div>
+
+<script>
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,$=i=>document.getElementById(i);
+const col=['#8b5cf6','#f2468f','#06b6d4','#ff9a3d','#a4e84b'];
+const fill=(el,a)=>{el.innerHTML=a.concat(a,a).map((t,i)=>`<span style="--c:${col[i%5]};--d:${col[(i+2)%5]}">${t}</span>`).join('')};
+fill($('r1'),['React','Next.js','Node.js','MongoDB','Power BI','Python']);
+fill($('r2'),['Java','C++','SQL','OpenAI API','Electron','JavaScript']);
+const bio=$('bio');bio.innerHTML=bio.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');
+const tour={about:'Meet the human behind the code!',do:'Five things she is good at.',projects:'My favourite part. Keep scrolling!',contact:'Liked what you saw? Say hello!'};
+let gone=false;
+function scroll(){const y=still?0:scrollY*.45;$('r1').style.translate=`${-900+y}px`;$('r2').style.translate=`${-200-y}px`;
+let cur='';for(const id in tour)if($(id).getBoundingClientRect().top<innerHeight*.55)cur=id;
+$('buddy').classList.toggle('off',gone||!cur);if(cur)$('tip').textContent=tour[cur]}
+addEventListener('scroll',scroll,{passive:true});scroll();
+$('bye').onclick=()=>{gone=true;scroll()};
+addEventListener('pointermove',e=>{if(still)return;const r=$('face').getBoundingClientRect(),dx=Math.max(-1,Math.min(1,(e.clientX-r.x-r.width/2)/400)),dy=Math.max(-1,Math.min(1,(e.clientY-r.y-r.height/2)/400));
+$('head').style.transform=`perspective(700px) rotateY(${dx*18}deg) rotateX(${-dy*12}deg)`;
+document.querySelectorAll('.iris').forEach(i=>i.style.translate=`${dx*9}px ${dy*9}px`)},{passive:true});
+$('face').onclick=()=>$('re').animate([{scale:'1 1'},{scale:'1 .08'},{scale:'1 1'}],450);
+$('copy').onclick=async e=>{try{await navigator.clipboard.writeText('techananya123@gmail.com');e.target.textContent='Email copied'}catch{e.target.textContent='Select the address above'}};
+
+const h1=document.querySelector('.hero h1');h1.setAttribute('aria-label',h1.textContent);
+let n=0;h1.innerHTML=h1.textContent.split(' ').map(w=>[...w].map(c=>`<span aria-hidden="true" style="--i:${n++}">${c}</span>`).join('')).join(' ');
+function bit(x,y,ch,dx,dy,ms){if(still)return;const e=document.createElement('span');e.className='bit';e.textContent=ch;e.style.left=x+'px';e.style.top=y+'px';document.body.append(e);
+e.animate([{translate:'0 0',opacity:1,rotate:'0deg'},{translate:`${dx}px ${dy}px`,opacity:0,rotate:(Math.random()*720-360)+'deg'}],{duration:ms,easing:'cubic-bezier(.2,.6,.4,1)'}).onfinish=()=>e.remove()}
+const pick=a=>a[Math.random()*a.length|0],fun=['✨','💜','⭐','🚀','💻','🎉'];
+function burst(x,y){for(let i=0;i<28;i++){const t=Math.random()*7,r=80+Math.random()*180;bit(x,y,pick(fun),Math.cos(t)*r,Math.sin(t)*r,900+Math.random()*600)}}
+addEventListener('pointerdown',e=>burst(e.clientX,e.clientY));
+let last=0;addEventListener('pointermove',e=>{if(e.timeStamp-last<70)return;last=e.timeStamp;bit(e.clientX,e.clientY,'✨',Math.random()*30-15,40,600)},{passive:true});
+const says=['I build AI friends!','Data? I love data.','Scroll down, it gets better!','I published a research paper!','Hire me? 😉'];let k=0;
+$('face').addEventListener('click',()=>{const t=$('talk');t.textContent=says[k++%says.length];t.animate([{scale:0},{scale:1.15},{scale:1}],400)});
+let rain;$('party').onclick=e=>{const on=!still&&document.body.classList.toggle('party');e.target.setAttribute('aria-pressed',on);e.target.textContent=still?'Motion is off on this device':on?'Stop the party':'Party mode';clearInterval(rain);
+if(on)rain=setInterval(()=>bit(Math.random()*innerWidth,-20,pick(fun),Math.random()*120-60,innerHeight,2600),130)};
+document.querySelectorAll('.proj,.box').forEach(c=>{c.onpointermove=e=>{if(still||e.pointerType!=='mouse')return;const r=c.getBoundingClientRect(),x=(e.clientX-r.x)/r.width-.5,y=(e.clientY-r.y)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*9}deg) rotateX(${-y*9}deg)`};c.onpointerleave=()=>c.style.transform=''});
+</script>
+</body>
+</html>
